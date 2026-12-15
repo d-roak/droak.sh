@@ -1,6 +1,7 @@
 import { Box } from "@droak/wterm";
 import experiences from "../../../data/experience.json";
 import education from "../../../data/education.json";
+import hackathons from "../../../data/hackathons.json";
 
 interface Experience {
   company: string;
@@ -9,6 +10,13 @@ interface Experience {
   period: string;
   website?: string;
   description: string[];
+}
+
+interface Hackathon {
+  event: string;
+  location: string;
+  year: string;
+  prize: string;
 }
 
 interface Education {
@@ -73,6 +81,17 @@ export function Experience() {
           </ul>
         </Box>
       ))}
+      <div className="section-divider">Hackathons</div>
+      <Box title="Prize winner">
+        <ul>
+          {(hackathons as Hackathon[]).map((h) => (
+            <li key={h.event}>
+              <strong>{h.event}</strong> ({h.year}): {h.prize}
+              <span className="muted"> &middot; {h.location}</span>
+            </li>
+          ))}
+        </ul>
+      </Box>
     </div>
   );
 }

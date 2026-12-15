@@ -1,0 +1,8 @@
+[
+  { "event": "Interchain Hacker House", "location": "Seoul, South Korea", "year": "2023", "prize": "1st place, Sovereign Infrastructure" },
+  { "event": "BUIDL Asia 2023", "location": "Seoul, South Korea", "year": "2023", "prize": "Gnosis" },
+  { "event": "ETHTokyo 2023", "location": "Tokyo, Japan", "year": "2023", "prize": "Aave, Sismo" },
+  { "event": "HackFS 2022", "location": "Remote", "year": "2022", "prize": "Tableland, IPFS/Filecoin" },
+  { "event": "HackMoney 2022", "location": "Remote", "year": "2022", "prize": "Coinbase Wallet, Covalent" },
+  { "event": "ETHAmsterdam", "location": "Amsterdam, Netherlands", "year": "2022", "prize": "SKALE Network" }
+]
