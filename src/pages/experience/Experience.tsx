@@ -33,7 +33,7 @@ export function Experience() {
     <div className="section-stack">
       <div className="section-divider">Education</div>
       {(education as Education[]).map((edu) => (
-        <Box key={edu.school} title={edu.school}>
+        <Box key={edu.degree} title={edu.school}>
           <p>
             <strong>{edu.degree}</strong>
           </p>
@@ -58,7 +58,7 @@ export function Experience() {
       ))}
       <div className="section-divider">Experience</div>
       {(experiences as Experience[]).map((exp) => (
-        <Box key={exp.company} title={exp.company}>
+        <Box key={`${exp.company}-${exp.period}`} title={exp.company}>
           <p>
             <strong>{exp.role}</strong>
           </p>

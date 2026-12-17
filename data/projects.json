@@ -1,5 +1,15 @@
 [
   {
+    "name": "glitch",
+    "description": "Trading research system in Rust and Python: market data, backtesting, and risk limits",
+    "href": "https://github.com/glitch-trading/glitch-core"
+  },
+  {
+    "name": "yuta",
+    "description": "Skills, memory, and command guardrails for AI coding agents",
+    "href": "https://github.com/d-roak/yuta"
+  },
+  {
     "name": "wterm",
     "description": "Minimal web component library that replicates classic terminal UI (TUI) components",
     "href": "https://github.com/d-roak/wterm"

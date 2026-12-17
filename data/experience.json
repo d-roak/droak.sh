@@ -1,5 +1,18 @@
 [
   {
+    "company": "Ziku",
+    "role": "Contract Software Engineer",
+    "location": "Remote",
+    "period": "Jul 2021 - Present",
+    "website": "https://ziku.io",
+    "description": [
+      "Built a multi-tenant legal platform: TypeScript API, PostgreSQL row-level security, job queue, and hash-chained audit log.",
+      "Built a pre-launch multi-agent LLM platform with task delegation, MCP tools, human approvals, and per-agent budgets.",
+      "Occasional contract work on Ethereum infrastructure, through my own company.",
+      "Contributed to open-source projects with a combined 10k+ GitHub stars."
+    ]
+  },
+  {
     "company": "Nieusync",
     "role": "Advisor",
     "location": "Portugal",
@@ -9,30 +22,6 @@
       "Multidisciplinary consulting firm serving Portuguese SMEs across digital, legal, strategy, operations, and fiscal practices.",
       "Help operations and automation teams design and build AI-integrated process automation systems in clients’ critical business paths.",
       "Built the internal stack hands-on, including a GDPR-compliant, matter-scoped client portal and LLM pipelines for legal document automation."
-    ]
-  },
-  {
-    "company": "1six Technologies",
-    "role": "Co-Founder & CTO -> Advisor",
-    "location": "Seoul, South Korea",
-    "period": "2025 - Present",
-    "website": "https://1six.tech",
-    "description": [
-      "Secured $2.5M seed funding from early investors.",
-      "Set company strategy and led a 7-person technical team, building product hands-on.",
-      "Built and shipped <a href='https://trade.nevada.app/'>Nevada Trade</a>, a perpetuals DEX with stablecoin-settled trading integrated on HyperLiquid's API, tailored to the APAC market."
-    ]
-  },
-  {
-    "company": "Ziku",
-    "role": "Owner",
-    "location": "Remote",
-    "period": "2021 - Present",
-    "website": "https://ziku.io",
-    "description": [
-      "Builds AI, distributed, and financial systems for operations, workflows, and relationships in financial products.",
-      "Previously operated as an engineering house, delivering contract work on core blockchain infrastructure projects in the Ethereum ecosystem.",
-      "Contributed to open-source projects with a combined 10k+ GitHub stars."
     ]
   },
   {
@@ -47,37 +36,59 @@
     ]
   },
   {
+    "company": "1six Technologies",
+    "role": "Co-Founder and Chief Technology Officer (CTO)",
+    "location": "Seoul, South Korea",
+    "period": "Apr 2025 - Apr 2026",
+    "website": "https://1six.tech",
+    "description": [
+      "Secured $2.5M seed funding from early investors.",
+      "Led a 7-person technical team building <a href='https://github.com/1sixtech/mojave'>Mojave</a>, an open-source Bitcoin layer 2 in Rust (full node, sequencer, prover).",
+      "After Mojave missed product-market fit, shipped <a href='https://trade.nevada.app/'>Nevada Trade</a>, a perpetual futures app on Hyperliquid for Korean retail traders."
+    ]
+  },
+  {
     "company": "Topology",
-    "role": "Research Engineer -> CTO",
+    "role": "Head of Engineering",
     "location": "Remote",
-    "period": "2024 - 2025",
+    "period": "Sep 2024 - Apr 2025",
     "description": [
       "VC-backed startup ($5M seed) building on-chain, distributed systems.",
       "Owned technical strategy and institutional partnerships, interfacing directly with external stakeholders.",
-      "Led 10+ engineers and built hands-on <a href='https://www.youtube.com/watch?v=kFmDiijLgRU'>distributed programs</a> on CRDTs."
+      "Led 10+ engineers building <a href='https://www.youtube.com/watch?v=kFmDiijLgRU'>Distributed Real-Time Programs (DRP)</a> until the company wound down in 2025.",
+      "Set up its benchmarks and CI regression checks; a replica merges 1,000 concurrent operations from a peer in about 170 ms."
+    ]
+  },
+  {
+    "company": "Topology",
+    "role": "Research Engineer",
+    "location": "Remote",
+    "period": "May 2024 - Sep 2024",
+    "description": [
+      "Designed DRP, a peer-to-peer CRDT protocol for real-time apps, end to end; built its first libp2p networking and node code."
     ]
   },
   {
     "company": "LambdaClass",
-    "role": "Software Engineer -> Head of Exploration Team",
+    "role": "Software Engineer and Developer Relations",
     "location": "Remote",
-    "period": "2023 - 2024",
+    "period": "Jul 2023 - Jan 2024",
     "website": "https://lambdaclass.com",
     "description": [
       "Software firm building critical systems across blockchain, AI, finance, and more.",
       "Ran developer relations, explaining complex systems to technical and non-technical audiences.",
       "Discovered, evaluated, and integrated emerging technologies, building prototypes and helping teams adopt them.",
-      "Supported 4 internal projects needing EVM and distributed-systems expertise, including <a href='https://github.com/AbdelStark/madara'>Madara</a> (a distributed sequencer), with 100+ open-source contributions."
+      "Supported 4 internal projects needing EVM and distributed-systems expertise, and merged 70 pull requests into <a href='https://github.com/AbdelStark/madara'>Madara</a>, a Rust sequencer (mostly CI, Docker, and release builds)."
     ]
   },
   {
     "company": "MARMMO",
-    "role": "Software Engineer -> Delegated CIO",
+    "role": "Senior IT and Software Engineer",
     "location": "Setúbal, Portugal",
-    "period": "2021 - 2023",
+    "period": "Feb 2021 - Jun 2023",
     "website": "https://marmmo.pt",
     "description": [
-      "Built the IT infrastructure from scratch for this stone-products manufacturer (cloud migration and security).",
+      "Built the IT infrastructure from scratch for this stone-products manufacturer (cloud, security, Ansible, Docker, CI/CD).",
       "Implemented internal tools and integrations to automate operations.",
       "Reduced stock-counting time by 86%."
     ]
@@ -86,7 +97,7 @@
     "company": "Accenture",
     "role": "Security Associate",
     "location": "Lisbon, Portugal",
-    "period": "2020 - 2021",
+    "period": "Nov 2020 - Jul 2021",
     "website": "https://accenture.com",
     "description": [
       "Deployed and maintained SailPoint IdentityIQ integrations for 20,000+ users across multiple banks, troubleshooting issues for client teams.",
@@ -97,7 +108,7 @@
     "company": "Solactive",
     "role": "System Administrator",
     "location": "Dresden, Germany",
-    "period": "2019",
+    "period": "Jan 2019 - Mar 2019",
     "website": "https://solactive.com",
     "description": [
       "German financial-index provider.",
@@ -109,7 +120,7 @@
     "company": "FCT | FCCN",
     "role": "Cybersecurity Intern",
     "location": "Lisboa, Portugal",
-    "period": "2017 - 2018",
+    "period": "Nov 2017 - Mar 2018",
     "website": "https://www.fccn.pt",
     "description": [
       "Portuguese public institution responsible for the management of the educational networks in Portugal.",
@@ -130,9 +141,9 @@
   },
   {
     "company": "NOVA-LINCS",
-    "role": "Research Assistant",
+    "role": "Research Assistant, Distributed Systems",
     "location": "Caparica, Portugal",
-    "period": "2015 - 2017",
+    "period": "Jul 2015 - Jul 2017",
     "website": "https://nova-lincs.di.fct.unl.pt",
     "description": [
       "NOVA University Computer Science research unit.",
